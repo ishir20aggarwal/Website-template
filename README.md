@@ -1,4 +1,4 @@
-# Nexus Studio — Professional Website Template
+# Website Template
 
 Board-ready multi-page HTML template with a defined color system, descriptive image placeholders, trust pages, and accessible markup.
 
@@ -26,10 +26,6 @@ Board-ready multi-page HTML template with a defined color system, descriptive im
 | Alternate sections | `#f2f2f2` |
 | Page background | `#ffffff` |
 
-## Typography
-
-- **Headings:** Libre Baskerville
-- **Body:** Source Sans 3
 
 ## Quick start
 
