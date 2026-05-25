@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Nexus Studio — consultations, media, and partnerships.">
+  <title>Contact — Nexus Studio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" class="logo-mark" width="32" height="32">
+        <span class="logo-text">Nexus<span class="logo-dot">.</span></span>
+      </a>
+      <nav class="nav-desktop" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Our Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-mobile" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Our Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Contact</span>
+        <h1>Office inquiries</h1>
+        <p>General inquiries receive a response within two business days. For RFPs, attach documents when your email client opens.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="reveal-left">
+            <span class="section-label">Direct contact</span>
+            <h2>Nexus Studio</h2>
+            <div class="contact-info-list">
+              <div class="contact-item">
+                <div class="contact-item-icon">GEN</div>
+                <div>
+                  <strong>General inquiries</strong>
+                  <p><a href="mailto:hello@nexusstudio.com">hello@nexusstudio.com</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">MED</div>
+                <div>
+                  <strong>Media</strong>
+                  <p><a href="mailto:media@nexusstudio.com">media@nexusstudio.com</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">PRT</div>
+                <div>
+                  <strong>Partnerships</strong>
+                  <p><a href="mailto:partners@nexusstudio.com">partners@nexusstudio.com</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">TEL</div>
+                <div>
+                  <strong>Telephone</strong>
+                  <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">LOC</div>
+                <div>
+                  <strong>Address</strong>
+                  <p>123 Creative Ave<br>New York, NY 10001</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">HRS</div>
+                <div>
+                  <strong>Office hours</strong>
+                  <p>Monday–Friday, 8:30 AM – 5:00 PM ET<br>Closed weekends and federal holidays</p>
+                </div>
+              </div>
+            </div>
+            <div class="image-block mt-lg">
+              <div class="image-placeholder">
+                <span>Map screenshot, building photo, or neighborhood context for your office address (600×340px)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal-right">
+            <form class="contact-form" action="#" method="post">
+              <p class="form-note">Demo form: submissions are not sent to a server. Connect to Formspree, Netlify Forms, or your backend before production use.</p>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First name</label>
+                  <input type="text" id="first-name" name="first-name" required>
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last name</label>
+                  <input type="text" id="last-name" name="last-name" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="organization">Organization</label>
+                <input type="text" id="organization" name="organization">
+              </div>
+              <div class="form-group">
+                <label for="service">Subject area</label>
+                <select id="service" name="service">
+                  <option value="">Select one...</option>
+                  <option value="advisory">Strategic advisory</option>
+                  <option value="communications">Brand &amp; communications</option>
+                  <option value="web">Web design &amp; development</option>
+                  <option value="research">Research &amp; analysis</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Brief description of your request and preferred timeline." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit inquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt section-spacious">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">FAQ</span>
+          <h2>Common questions</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>What is your typical response time?</h3>
+            <p>We acknowledge inquiries within two business days. Proposals for defined projects usually follow within one to two weeks.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Do you work outside New England?</h3>
+            <p>Yes. Much of our work is conducted remotely, with travel scheduled when on-site meetings are required.</p>
+          </article>
+          <article class="card reveal">
+            <h3>How are fees structured?</h3>
+            <p>Fixed fees are quoted for specified deliverables. Retainers are billed monthly in advance under a written agreement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="" width="32" height="32">
+            <span class="logo-text">Nexus<span class="logo-dot">.</span></span>
+          </a>
+          <p>We help mission-driven organizations communicate clearly, plan responsibly, and deliver digital work that holds up to public scrutiny.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Site</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="leadership.html">Leadership</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="work.html">Our Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@nexusstudio.com">hello@nexusstudio.com</a></li>
+            <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+            <li>123 Creative Ave, NY 10001</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Nexus Studio. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

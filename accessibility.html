@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Studio accessibility statement.">
+  <title>Accessibility — Nexus Studio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" class="logo-mark" width="32" height="32">
+        <span class="logo-text">Nexus<span class="logo-dot">.</span></span>
+      </a>
+      <nav class="nav-desktop" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Our Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-mobile" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Our Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Legal</span>
+        <h1>Accessibility statement</h1>
+        <p>Nexus Studio is committed to making our website usable for the widest possible audience.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose reveal">
+        <h2>Conformance target</h2>
+        <p>We aim to meet Web Content Accessibility Guidelines (WCAG) 2.1 Level AA. This template includes semantic HTML, keyboard focus styles, skip navigation, form labels, and alt text on images.</p>
+
+        <h2>Measures we support</h2>
+        <ul>
+          <li>Resizable text without loss of content or function</li>
+          <li>Visible keyboard focus indicators on interactive elements</li>
+          <li>Sufficient color contrast for body text and headings</li>
+          <li>Reduced-motion support via the <code>prefers-reduced-motion</code> setting</li>
+        </ul>
+
+        <h2>Known limitations</h2>
+        <p>Third-party images load from an external CDN. Embedded maps or videos, if added later, require their own accessibility review.</p>
+
+        <h2>Feedback</h2>
+        <p>If you encounter a barrier on this site, contact <a href="mailto:hello@nexusstudio.com" class="text-link">hello@nexusstudio.com</a> or call <a href="tel:+15551234567" class="text-link">+1 (555) 123-4567</a>. We respond within five business days.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="" width="32" height="32">
+            <span class="logo-text">Nexus<span class="logo-dot">.</span></span>
+          </a>
+          <p>We help mission-driven organizations communicate clearly, plan responsibly, and deliver digital work that holds up to public scrutiny.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Site</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@nexusstudio.com">hello@nexusstudio.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Nexus Studio. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
